@@ -1,0 +1,739 @@
+{
+ "nominal": {
+  "scripted K=0.6": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 4.2,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 4.75,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "BC 10 demos": {
+   "successes": 43,
+   "trials": 100,
+   "rate": 0.43,
+   "ci95": [
+    0.337,
+    0.528
+   ],
+   "median_time_s": 5.25,
+   "outcomes": {
+    "success": 43,
+    "no grasp": 18,
+    "lost after lift": 39
+   }
+  },
+  "BC 50 demos": {
+   "successes": 97,
+   "trials": 100,
+   "rate": 0.97,
+   "ci95": [
+    0.915,
+    0.99
+   ],
+   "median_time_s": 4.8,
+   "outcomes": {
+    "success": 97,
+    "no grasp": 3
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 87,
+   "trials": 100,
+   "rate": 0.87,
+   "ci95": [
+    0.79,
+    0.922
+   ],
+   "median_time_s": 4.85,
+   "outcomes": {
+    "success": 87,
+    "lost after lift": 13
+   }
+  }
+ },
+ "camera bias 5 mm": {
+  "scripted K=0.6": {
+   "successes": 99,
+   "trials": 100,
+   "rate": 0.99,
+   "ci95": [
+    0.946,
+    0.998
+   ],
+   "median_time_s": 4.2,
+   "outcomes": {
+    "success": 99,
+    "lost after lift": 1
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 99,
+   "trials": 100,
+   "rate": 0.99,
+   "ci95": [
+    0.946,
+    0.998
+   ],
+   "median_time_s": 4.75,
+   "outcomes": {
+    "success": 99,
+    "lost after lift": 1
+   }
+  },
+  "BC 10 demos": {
+   "successes": 41,
+   "trials": 100,
+   "rate": 0.41,
+   "ci95": [
+    0.319,
+    0.508
+   ],
+   "median_time_s": 5.35,
+   "outcomes": {
+    "lost after lift": 43,
+    "no grasp": 16,
+    "success": 41
+   }
+  },
+  "BC 50 demos": {
+   "successes": 92,
+   "trials": 100,
+   "rate": 0.92,
+   "ci95": [
+    0.85,
+    0.959
+   ],
+   "median_time_s": 4.83,
+   "outcomes": {
+    "success": 92,
+    "lost after lift": 5,
+    "no grasp": 3
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 83,
+   "trials": 100,
+   "rate": 0.83,
+   "ci95": [
+    0.745,
+    0.891
+   ],
+   "median_time_s": 4.9,
+   "outcomes": {
+    "success": 83,
+    "lost after lift": 17
+   }
+  }
+ },
+ "camera bias 10 mm": {
+  "scripted K=0.6": {
+   "successes": 95,
+   "trials": 100,
+   "rate": 0.95,
+   "ci95": [
+    0.888,
+    0.978
+   ],
+   "median_time_s": 4.25,
+   "outcomes": {
+    "success": 95,
+    "lost after lift": 4,
+    "no grasp": 1
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 96,
+   "trials": 100,
+   "rate": 0.96,
+   "ci95": [
+    0.902,
+    0.984
+   ],
+   "median_time_s": 4.83,
+   "outcomes": {
+    "success": 96,
+    "lost after lift": 3,
+    "no grasp": 1
+   }
+  },
+  "BC 10 demos": {
+   "successes": 26,
+   "trials": 100,
+   "rate": 0.26,
+   "ci95": [
+    0.184,
+    0.354
+   ],
+   "median_time_s": 5.5,
+   "outcomes": {
+    "lost after lift": 49,
+    "no grasp": 25,
+    "success": 26
+   }
+  },
+  "BC 50 demos": {
+   "successes": 83,
+   "trials": 100,
+   "rate": 0.83,
+   "ci95": [
+    0.745,
+    0.891
+   ],
+   "median_time_s": 4.95,
+   "outcomes": {
+    "success": 83,
+    "lost after lift": 11,
+    "no grasp": 6
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 65,
+   "trials": 100,
+   "rate": 0.65,
+   "ci95": [
+    0.553,
+    0.736
+   ],
+   "median_time_s": 4.9,
+   "outcomes": {
+    "success": 65,
+    "lost after lift": 31,
+    "no grasp": 4
+   }
+  }
+ },
+ "camera bias 20 mm": {
+  "scripted K=0.6": {
+   "successes": 65,
+   "trials": 100,
+   "rate": 0.65,
+   "ci95": [
+    0.553,
+    0.736
+   ],
+   "median_time_s": 4.35,
+   "outcomes": {
+    "success": 65,
+    "no grasp": 32,
+    "lost after lift": 3
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 58,
+   "trials": 100,
+   "rate": 0.58,
+   "ci95": [
+    0.482,
+    0.672
+   ],
+   "median_time_s": 4.85,
+   "outcomes": {
+    "lost after lift": 8,
+    "success": 58,
+    "no grasp": 34
+   }
+  },
+  "BC 10 demos": {
+   "successes": 16,
+   "trials": 100,
+   "rate": 0.16,
+   "ci95": [
+    0.101,
+    0.244
+   ],
+   "median_time_s": 5.48,
+   "outcomes": {
+    "no grasp": 55,
+    "lost after lift": 29,
+    "success": 16
+   }
+  },
+  "BC 50 demos": {
+   "successes": 49,
+   "trials": 100,
+   "rate": 0.49,
+   "ci95": [
+    0.394,
+    0.587
+   ],
+   "median_time_s": 4.95,
+   "outcomes": {
+    "no grasp": 37,
+    "success": 49,
+    "lost after lift": 14
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 32,
+   "trials": 100,
+   "rate": 0.32,
+   "ci95": [
+    0.237,
+    0.417
+   ],
+   "median_time_s": 5.25,
+   "outcomes": {
+    "no grasp": 34,
+    "lost after lift": 34,
+    "success": 32
+   }
+  }
+ },
+ "pose jitter 5 mm": {
+  "scripted K=0.6": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 4.55,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 5.05,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "BC 10 demos": {
+   "successes": 66,
+   "trials": 100,
+   "rate": 0.66,
+   "ci95": [
+    0.563,
+    0.745
+   ],
+   "median_time_s": 5.43,
+   "outcomes": {
+    "success": 66,
+    "no grasp": 14,
+    "lost after lift": 20
+   }
+  },
+  "BC 50 demos": {
+   "successes": 98,
+   "trials": 100,
+   "rate": 0.98,
+   "ci95": [
+    0.93,
+    0.994
+   ],
+   "median_time_s": 4.8,
+   "outcomes": {
+    "success": 98,
+    "lost after lift": 1,
+    "no grasp": 1
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 5.15,
+   "outcomes": {
+    "success": 100
+   }
+  }
+ },
+ "latency 100 ms": {
+  "scripted K=0.6": {
+   "successes": 0,
+   "trials": 100,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.037
+   ],
+   "median_time_s": null,
+   "outcomes": {
+    "no grasp": 100
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 5.5,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "BC 10 demos": {
+   "successes": 29,
+   "trials": 100,
+   "rate": 0.29,
+   "ci95": [
+    0.21,
+    0.385
+   ],
+   "median_time_s": 7.4,
+   "outcomes": {
+    "lost after lift": 56,
+    "no grasp": 15,
+    "success": 29
+   }
+  },
+  "BC 50 demos": {
+   "successes": 71,
+   "trials": 100,
+   "rate": 0.71,
+   "ci95": [
+    0.615,
+    0.79
+   ],
+   "median_time_s": 5.8,
+   "outcomes": {
+    "success": 71,
+    "lost after lift": 28,
+    "no grasp": 1
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 99,
+   "trials": 100,
+   "rate": 0.99,
+   "ci95": [
+    0.946,
+    0.998
+   ],
+   "median_time_s": 5.2,
+   "outcomes": {
+    "success": 99,
+    "no grasp": 1
+   }
+  }
+ },
+ "latency 200 ms": {
+  "scripted K=0.6": {
+   "successes": 0,
+   "trials": 100,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.037
+   ],
+   "median_time_s": null,
+   "outcomes": {
+    "no grasp": 100
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 19,
+   "trials": 100,
+   "rate": 0.19,
+   "ci95": [
+    0.125,
+    0.278
+   ],
+   "median_time_s": 7.85,
+   "outcomes": {
+    "no grasp": 81,
+    "success": 19
+   }
+  },
+  "BC 10 demos": {
+   "successes": 12,
+   "trials": 100,
+   "rate": 0.12,
+   "ci95": [
+    0.07,
+    0.198
+   ],
+   "median_time_s": 9.18,
+   "outcomes": {
+    "lost after lift": 59,
+    "no grasp": 29,
+    "success": 12
+   }
+  },
+  "BC 50 demos": {
+   "successes": 6,
+   "trials": 100,
+   "rate": 0.06,
+   "ci95": [
+    0.028,
+    0.125
+   ],
+   "median_time_s": 9.55,
+   "outcomes": {
+    "success": 6,
+    "lost after lift": 80,
+    "no grasp": 14
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 95,
+   "trials": 100,
+   "rate": 0.95,
+   "ci95": [
+    0.888,
+    0.978
+   ],
+   "median_time_s": 7.4,
+   "outcomes": {
+    "success": 95,
+    "no grasp": 3,
+    "lost after lift": 2
+   }
+  }
+ },
+ "low friction 0.15-0.3": {
+  "scripted K=0.6": {
+   "successes": 84,
+   "trials": 100,
+   "rate": 0.84,
+   "ci95": [
+    0.756,
+    0.899
+   ],
+   "median_time_s": 5.25,
+   "outcomes": {
+    "success": 84,
+    "lost after lift": 16
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 96,
+   "trials": 100,
+   "rate": 0.96,
+   "ci95": [
+    0.902,
+    0.984
+   ],
+   "median_time_s": 6.15,
+   "outcomes": {
+    "success": 96,
+    "lost after lift": 4
+   }
+  },
+  "BC 10 demos": {
+   "successes": 5,
+   "trials": 100,
+   "rate": 0.05,
+   "ci95": [
+    0.022,
+    0.112
+   ],
+   "median_time_s": 9.75,
+   "outcomes": {
+    "lost after lift": 79,
+    "no grasp": 16,
+    "success": 5
+   }
+  },
+  "BC 50 demos": {
+   "successes": 24,
+   "trials": 100,
+   "rate": 0.24,
+   "ci95": [
+    0.167,
+    0.332
+   ],
+   "median_time_s": 4.72,
+   "outcomes": {
+    "lost after lift": 73,
+    "success": 24,
+    "no grasp": 3
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 65,
+   "trials": 100,
+   "rate": 0.65,
+   "ci95": [
+    0.553,
+    0.736
+   ],
+   "median_time_s": 4.75,
+   "outcomes": {
+    "lost after lift": 35,
+    "success": 65
+   }
+  }
+ },
+ "heavy cube 0.3-0.6 kg": {
+  "scripted K=0.6": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 4.2,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 100,
+   "trials": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "median_time_s": 4.8,
+   "outcomes": {
+    "success": 100
+   }
+  },
+  "BC 10 demos": {
+   "successes": 70,
+   "trials": 100,
+   "rate": 0.7,
+   "ci95": [
+    0.604,
+    0.781
+   ],
+   "median_time_s": 5.15,
+   "outcomes": {
+    "success": 70,
+    "no grasp": 18,
+    "lost after lift": 12
+   }
+  },
+  "BC 50 demos": {
+   "successes": 97,
+   "trials": 100,
+   "rate": 0.97,
+   "ci95": [
+    0.915,
+    0.99
+   ],
+   "median_time_s": 4.75,
+   "outcomes": {
+    "success": 97,
+    "no grasp": 3
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 90,
+   "trials": 100,
+   "rate": 0.9,
+   "ci95": [
+    0.826,
+    0.945
+   ],
+   "median_time_s": 5.0,
+   "outcomes": {
+    "lost after lift": 10,
+    "success": 90
+   }
+  }
+ },
+ "combined": {
+  "scripted K=0.6": {
+   "successes": 91,
+   "trials": 100,
+   "rate": 0.91,
+   "ci95": [
+    0.838,
+    0.952
+   ],
+   "median_time_s": 5.35,
+   "outcomes": {
+    "success": 91,
+    "lost after lift": 4,
+    "no grasp": 5
+   }
+  },
+  "scripted K=0.15": {
+   "successes": 91,
+   "trials": 100,
+   "rate": 0.91,
+   "ci95": [
+    0.838,
+    0.952
+   ],
+   "median_time_s": 4.85,
+   "outcomes": {
+    "success": 91,
+    "no grasp": 4,
+    "lost after lift": 5
+   }
+  },
+  "BC 10 demos": {
+   "successes": 50,
+   "trials": 100,
+   "rate": 0.5,
+   "ci95": [
+    0.404,
+    0.596
+   ],
+   "median_time_s": 6.4,
+   "outcomes": {
+    "lost after lift": 31,
+    "no grasp": 19,
+    "success": 50
+   }
+  },
+  "BC 50 demos": {
+   "successes": 87,
+   "trials": 100,
+   "rate": 0.87,
+   "ci95": [
+    0.79,
+    0.922
+   ],
+   "median_time_s": 5.05,
+   "outcomes": {
+    "success": 87,
+    "lost after lift": 12,
+    "no grasp": 1
+   }
+  },
+  "DAgger 10+40": {
+   "successes": 92,
+   "trials": 100,
+   "rate": 0.92,
+   "ci95": [
+    0.85,
+    0.959
+   ],
+   "median_time_s": 5.08,
+   "outcomes": {
+    "success": 92,
+    "lost after lift": 8
+   }
+  }
+ }
+}

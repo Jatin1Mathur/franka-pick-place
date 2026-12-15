@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "franka-pick-place"
+version = "0.1.0"
+description = "Franka Panda pick-and-place in MuJoCo: scripted control, imitation learning, robustness tests"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mujoco>=3.2", "numpy>=1.26", "scikit-learn>=1.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "imageio>=2.34"]
+
+[tool.setuptools]
+packages = ["fpp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+exclude = ["assets"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
